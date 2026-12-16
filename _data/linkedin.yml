@@ -1,6 +1,12 @@
 # Posts shown in the "Posts" section of the homepage.
 # Newest first. To add one, copy a block below and change the details.
 # url: paste the post's link (on LinkedIn: "..." > "Copy link to post").
+- title: "Book chapter · Machine Learning-Driven Strategies for Biofuel Production and Process Optimization"
+  date: "Dec 2026"
+  summary: "Co-authored with Dr. Rupesh S in Elsevier's Encyclopedia of Fuel Processing Technology: the mathematical principles, algorithms and ML models behind biofuel production."
+  tags: [MachineLearning, SustainableEnergy, CleanEnergy, MathematicalModelling]
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7538596599535587328/
+
 - title: "NPTEL Elite Certification · Principles of Functional Materials Synthesis"
   date: "Nov 2026"
   summary: "An IISc Bengaluru course by Prof. Pavan Nukala (CeNSE): Ellingham diagrams, thin-film deposition, semiconductor fabrication, phase-change memory and X-ray diffraction."
